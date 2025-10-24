@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="main1">
+        <div class="todoHead">
+            <h2><i class="fa-solid fa-book"></i> Write Your Todo</h2>
+
+            <div class="Tcount">
+                <span class="count">0</span>
+                /
+                <span>5</span>
+            </div>
+        </div>
+
+        <div class="todoWrite">
+            <input type="text" class="todoInput" placeholder="Add your Task">
+            <button onclick="handleBtn()">+</button>
+        </div>
+
+        <div class="error">
+            <p class="errorTodo"></p>
+        </div>
+
+        <div class="allTodo"></div>
+    </div>
+
+    <div class="main2">
+        <div class="not">
+            <h2>Your Space is Full .Please Free Some Space  !!</h2>
+        </div>
+
+        <div class="notImg">
+            <img src="https://media.tenor.com/sKDzNg2OwAsAAAAm/sad-face-emoji.webp">
+        </div>
+        <div class="notBtn">
+            <button class="back" onclick="handleBack()">Back Todo</button>
+        </div>
+    </div>
+
+
+    <!-- js -->
+     <script src="js/script.js"></script>
+</body>
+</html>
